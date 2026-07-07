@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#3F51B5</color>
+    <color name="red">#FFD50000</color>
+    <color name="semi_transparent_white">#80FFFFFF</color>
+    <color name="skyblue">#03A9F4</color>
+    <color name="golden">#FFD700</color>
+    <color name="black_transparent">#BF000000</color>
+    <color name="darkgray">#1B1B1B</color>
+    <color name="navyblue">#001F3F</color>
+    <color name="neonpink">#FF0FFF</color>
+    <color name="cream">#FFFDD0</color>
+    <color name="darkslate">#2D4059</color>
+    <color name="slategray">#2A2D34</color>
+    <color name="aqua">#08D9D6</color>
+    <color name="vividred">#FF2E63 </color>
+    <color name="lightgra">#EAEAEA</color>
+    <color name="darkpink">#FF1493</color>
+
+
+
+
+</resources>

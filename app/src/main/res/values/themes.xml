@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ABApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+
+    <style name="ToolbarTheme" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textStyle">bold</item> <!-- Bold text style -->
+        <!-- <item name="android:textAppearance">?android:attr/textAppearanceLarge</item>-->
+    </style>
+
+    <style name="Theme.ABApplication" parent="Base.Theme.ABApplication" />
+    <style name="DailogAnimation">
+        <item name="android:windowEnterAnimation">@anim/bottomdown</item>
+        <item name="android:windowExitAnimation">@anim/bottomup</item>
+    </style>
+</resources>

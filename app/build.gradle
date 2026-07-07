@@ -1,0 +1,56 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.google.gms.google.services)
+}
+
+android {
+    namespace 'prime.software.abapplication'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "prime.software.abapplication"
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+dependencies {
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+    implementation 'com.github.freelancerMizan:Activity-Change-Animation:1.0.0'
+    implementation 'nl.joery.animatedbottombar:library:1.1.0'
+    implementation 'com.airbnb.android:lottie:5.2.0'
+
+    implementation 'com.sackcentury:shinebutton:1.0.0'
+    implementation 'com.github.markushi:circlebutton:1.1'
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+
+    implementation 'com.google.android.gms:play-services-auth:20.5.0' // Google Sign-In
+    implementation platform('com.google.firebase:firebase-bom:32.0.0')
+    implementation 'com.google.firebase:firebase-auth' // Firebase Authentication
+
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+
+    implementation libs.firebase.database
+    implementation libs.firebase.auth
+
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}
